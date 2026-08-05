@@ -15,22 +15,16 @@ const secondaryButton = {
 };
 const items = [
   {
-    imageSrc: "https://picsum.photos/seed/1260394240/1200/800"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1785954195871-eeuodv1e.jpg"
   },
   {
-    imageSrc: "https://picsum.photos/seed/1833046953/1200/800"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1785954195872-up1uea7m.jpg"
   },
   {
-    imageSrc: "https://picsum.photos/seed/1246078868/1200/800"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1785954195873-ftu8ta7p.jpg"
   },
   {
-    imageSrc: "https://picsum.photos/seed/983776212/1200/800"
-  },
-  {
-    imageSrc: "https://picsum.photos/seed/1676544925/1200/800"
-  },
-  {
-    imageSrc: "https://picsum.photos/seed/1022768970/1200/800"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1785954195873-1nn83zn4.jpg"
   }
 ];
 
