@@ -14,11 +14,11 @@ export default function ContactSection(): React.JSX.Element {
           text="Bereit für ein kulinarisches Highlight? Senden Sie uns eine Anfrage für Ihr nächstes Event."
           primaryButton={{
             text: "Jetzt anfragen",
-            href: "mailto:anfrage@betrcatering.de",
+            href: "mailto:betrcatering@gmail.com",
           }}
           secondaryButton={{
             text: "Rufen Sie an",
-            href: "tel:+49123456789",
+            href: "tel:+4917661325375",
           }}
           textAnimation="slide-up"
         />
