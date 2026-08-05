@@ -57,7 +57,7 @@ const HeroInline = () => {
         </div>
 
         <TextAnimation
-          text={"Kulinarische Highlights für besondere Anlässe"}
+          text={"Business Catering für Unternehmen"}
           variant={"slide-up"}
           gradientText={true}
           tag="h1"
@@ -65,7 +65,7 @@ const HeroInline = () => {
         />
 
         <TextAnimation
-          text={"Wir bringen erstklassige Geschmackserlebnisse direkt zu Ihrem Event – von Firmenfeiern bis hin zu privaten Jubiläen."}
+          text={"Frühstück, Lunch & Meetings – professionell, frisch und zuverlässig."}
           variant={"slide-up"}
           gradientText={false}
           tag="p"
