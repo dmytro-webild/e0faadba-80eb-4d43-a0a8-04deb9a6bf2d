@@ -5,15 +5,15 @@
 
 :root {
   /* @colorThemes/lightTheme/grayNavyBlue */
-  --background: #f6f0e9;
-  --card: #efe7dd;
-  --foreground: #2b180a;
-  --primary-cta: #2b180a;
-  --primary-cta-text: #f6f0e9;
-  --secondary-cta: #efe7dd;
-  --secondary-cta-text: #2b180a;
-  --accent: #94877c;
-  --background-accent: #afa094;
+  --background: #f9aa86;
+  --card: #fcbe9f;
+  --foreground: #1c1c1c;
+  --primary-cta: #1c1c1c;
+  --primary-cta-text: #f9aa86;
+  --secondary-cta: #fcbe9f;
+  --secondary-cta-text: #1c1c1c;
+  --accent: #6e4a3b;
+  --background-accent: #e09370;
 
   /* @layout/border-radius/rounded */
   --radius: 1.5rem;
