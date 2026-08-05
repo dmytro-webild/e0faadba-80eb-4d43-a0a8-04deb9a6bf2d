@@ -60,29 +60,12 @@ export default function Layout() {
           title: "Kontakt",
           items: [
             {
-              label: "anfrage@betrcatering.de",
-              href: "mailto:anfrage@betrcatering.de",
+              label: "betrcatering@gmail.com",
+              href: "mailto:betrcatering@gmail.com",
             },
             {
-              label: "+49 123 456789",
-              href: "tel:+49123456789",
-            },
-          ],
-        },
-        {
-          title: "Menü",
-          items: [
-            {
-              label: "Fingerfood",
-              href: "#menu",
-            },
-            {
-              label: "Buffets",
-              href: "#menu",
-            },
-            {
-              label: "Getränke",
-              href: "#menu",
+              label: "+49 176 61325375",
+              href: "tel:+4917661325375",
             },
           ],
         },
