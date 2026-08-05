@@ -59,7 +59,7 @@ const HeroInline = () => {
         />
 
         <TextAnimation
-          text={"Frühstück, Lunch & Meetings – professionell, frisch und zuverlässig."}
+          text={"Für die Qualität, die man schmeckt: Frisch. Hochwertig. Zuverlässig."}
           variant={"slide-up"}
           gradientText={false}
           tag="p"
