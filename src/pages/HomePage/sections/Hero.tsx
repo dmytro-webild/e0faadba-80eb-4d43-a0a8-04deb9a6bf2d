@@ -51,7 +51,7 @@ const HeroInline = () => {
         </div>
 
         <TextAnimation
-          text={"Business Catering für Unternehmen"}
+          text={"Qualität, die man schmeckt."}
           variant={"slide-up"}
           gradientText={true}
           tag="h1"
@@ -59,12 +59,16 @@ const HeroInline = () => {
         />
 
         <TextAnimation
-          text={"Für die Qualität, die man schmeckt: Frisch. Hochwertig. Zuverlässig."}
+          text={"Frisch. Hochwertig. Zuverlässig."}
           variant={"slide-up"}
           gradientText={false}
           tag="p"
-          className="md:max-w-7/10 text-lg md:text-xl leading-snug text-balance"
+          className="md:max-w-7/10 text-xl md:text-2xl font-medium leading-snug text-balance"
         />
+
+        <p className="md:max-w-7/10 text-base md:text-lg text-foreground/80 leading-relaxed text-balance">
+          Mit ausgewählten Zutaten, liebevoller Zubereitung und pünktlicher Lieferung sorgen wir für einen professionellen Auftritt bei jedem Meeting.
+        </p>
 
         <div className="flex flex-wrap justify-center gap-3 mt-2 md:mt-3">
           <Button text={primaryButton.text} href={primaryButton.href} variant="primary"/>
