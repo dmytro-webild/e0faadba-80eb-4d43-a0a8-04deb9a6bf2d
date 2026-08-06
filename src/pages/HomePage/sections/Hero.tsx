@@ -25,6 +25,9 @@ const items = [
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1785954195873-1nn83zn4.jpg"
+  },
+  {
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786033849719-qnj31gcr.jpg"
   }
 ];
 
