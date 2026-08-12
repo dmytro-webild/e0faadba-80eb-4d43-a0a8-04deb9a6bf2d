@@ -15,19 +15,13 @@ const secondaryButton = {
 };
 const items = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1785954195871-eeuodv1e.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786519938097-qg3gqqxd.jpg"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1785954195872-up1uea7m.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786519938098-6hglab8c.jpg"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1785954195873-ftu8ta7p.jpg"
-  },
-  {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1785954195873-1nn83zn4.jpg"
-  },
-  {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786033849719-qnj31gcr.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786519938099-t05e4vmh.jpg"
   }
 ];
 
