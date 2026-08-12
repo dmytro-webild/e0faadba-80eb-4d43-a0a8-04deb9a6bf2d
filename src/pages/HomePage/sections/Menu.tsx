@@ -17,37 +17,37 @@ const items = [
     title: "Hauptgänge",
     description: "Von traditionell bis modern.",
     href: "#",
-    imageSrc: "http://img.b2bpic.net/free-photo/delicious-street-food-still-life_23-2151535343.jpg"
+    imageSrc: ""
   },
   {
     title: "Desserts",
     description: "Süße Vollendung.",
     href: "#",
-    imageSrc: "http://img.b2bpic.net/free-photo/top-view-dessert-chocolate-souffle-with-berries_141793-4301.jpg"
+    imageSrc: ""
   },
   {
     title: "Getränke",
     description: "Erfrischend kuratiert.",
     href: "#",
-    imageSrc: "http://img.b2bpic.net/free-photo/low-angle-close-up-shot-martini-glasses-party-table-restaurant-dinnerware-glassware-alcohol-festive-celebration-drinks-beverages-mood_7502-5858.jpg"
+    imageSrc: ""
   },
   {
     title: "Salate",
     description: "Frisch und gesund.",
     href: "#",
-    imageSrc: "http://img.b2bpic.net/free-photo/salad-with-grilled-vegetables-broccoli_141793-931.jpg"
+    imageSrc: ""
   },
   {
     title: "Brotkörbe",
     description: "Handwerklich gebacken.",
     href: "#",
-    imageSrc: "http://img.b2bpic.net/free-photo/table-lunch-restaurant-catering-cooking_1203-5221.jpg"
+    imageSrc: ""
   },
   {
     title: "Buffets",
     description: "Alles was Ihr Herz begehrt.",
     href: "#",
-    imageSrc: "http://img.b2bpic.net/free-photo/lot-variety-fruits-drinks-served-celebration-table_8353-9832.jpg"
+    imageSrc: ""
   }
 ];
 
