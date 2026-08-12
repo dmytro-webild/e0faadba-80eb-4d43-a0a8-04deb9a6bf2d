@@ -80,6 +80,20 @@ const HeroInline = () => {
             <br className="hidden sm:inline" />
             Frisch zubereitet, hochwertig präsentiert und unkompliziert geliefert.
           </p>
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-3">
+            <a
+              href="#menu"
+              className="px-6 py-3.5 rounded-xl bg-[#fcbe9f] text-foreground font-semibold text-sm md:text-base border border-foreground/10 shadow-sm hover:bg-[#f8b08e] transition-all text-center"
+            >
+              Pakete entdecken
+            </a>
+            <a
+              href="#contact"
+              className="px-6 py-3.5 rounded-xl bg-white hover:bg-white/90 text-foreground font-semibold text-sm md:text-base border border-foreground transition-all text-center"
+            >
+              Catering anfragen
+            </a>
+          </div>
         </div>
 
         {/* Bestehender Slider (60%) */}
