@@ -16,7 +16,19 @@ const secondaryButton = {
 };
 const items = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786532910010-srnud2ob.jpg?_wi=1"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786519938097-qg3gqqxd.jpg"
+  },
+  {
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786519938098-6hglab8c.jpg"
+  },
+  {
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786519938099-t05e4vmh.jpg"
+  },
+  {
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786530746651-uvg3xr2h.jpg"
+  },
+  {
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786530746653-dn0ccm71.jpg"
   }
 ];
 
