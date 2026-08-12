@@ -7,35 +7,23 @@ import { StyleProvider } from "@/components/ui/StyleProvider";
 
 export default function Layout() {
   const navItems = [
-  {
-    "name": "Services",
-    "href": "#services"
-  },
-  {
-    "name": "Menu",
-    "href": "#menu"
-  },
-  {
-    "name": "Testimonials",
-    "href": "#testimonials"
-  },
-  {
-    "name": "Contact",
-    "href": "#contact"
-  },
-  {
-    "name": "Hero",
-    "href": "#hero"
-  },
-  {
-    "name": "Metrics",
-    "href": "#metrics"
-  },
-  {
-    "name": "Faq",
-    "href": "#faq"
-  }
-];
+    {
+      "name": "Frühstück",
+      "href": "#menu"
+    },
+    {
+      "name": "Lunch",
+      "href": "#menu"
+    },
+    {
+      "name": "Warum betr?",
+      "href": "#services"
+    },
+    {
+      "name": "FAQ",
+      "href": "#faq"
+    }
+  ];
 
   return (
     <StyleProvider buttonVariant="elastic" siteBackground="floatingGradient" heroBackground="cornerGlow">
