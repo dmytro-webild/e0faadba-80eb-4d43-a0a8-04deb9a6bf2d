@@ -22,6 +22,12 @@ const items = [
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786519938099-t05e4vmh.jpg"
+  },
+  {
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786530554898-qsvxl0c7.jpg"
+  },
+  {
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786530554899-xpwo0sxn.jpg"
   }
 ];
 
