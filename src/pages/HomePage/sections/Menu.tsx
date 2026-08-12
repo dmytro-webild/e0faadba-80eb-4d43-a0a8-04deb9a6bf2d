@@ -123,7 +123,7 @@ const MenuInline = () => {
         <div className="w-content-width mx-auto grid grid-cols-1 md:grid-cols-6 gap-3">
           {items.map((item, index) => (
             <ScrollReveal key={item.title} variant="fade-blur" delay={staggerDelays[index]} className={cls("col-span-1 group", gridClasses[index])}>
-              <a href={item.href} className="block relative overflow-hidden rounded">
+              <div className="block relative overflow-hidden rounded">
                 <div className="h-80 xl:h-100 2xl:h-120 overflow-hidden">
                   <ImageOrVideo
                     imageSrc={item.imageSrc}
@@ -145,7 +145,7 @@ const MenuInline = () => {
                     </div>
                   </div>
                 </div>
-              </a>
+              </div>
             </ScrollReveal>
           ))}
         </div>
