@@ -67,7 +67,19 @@ const HeroInline = () => {
       <HeroBackgroundSlot />
       <div className="w-content-width mx-auto flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
         {/* Leerer Textbereich (40%) */}
-        <div className="w-full lg:w-[40%] flex flex-col justify-center min-h-[100px] lg:min-h-[400px]">
+        <div className="w-full lg:w-[40%] flex flex-col justify-center gap-4 text-left">
+          <span className="text-xs md:text-sm font-semibold tracking-widest text-foreground/70 uppercase">
+            BUSINESS BREAKFAST & LUNCH
+          </span>
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-foreground leading-[1.1]">
+            Better Taste.<br />
+            <span className="text-[#6e4a3b]">Better Meetings.</span>
+          </h1>
+          <p className="text-base md:text-lg text-foreground/80 font-normal leading-relaxed max-w-xl">
+            Modernes Frühstück und Lunch für Unternehmen, Meetings, Workshops und Teams.
+            <br className="hidden sm:inline" />
+            Frisch zubereitet, hochwertig präsentiert und unkompliziert geliefert.
+          </p>
         </div>
 
         {/* Bestehender Slider (60%) */}
