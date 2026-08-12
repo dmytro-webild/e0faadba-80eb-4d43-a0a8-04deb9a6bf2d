@@ -33,15 +33,27 @@ const items = [
 ];
 
 const Carousel = () => {
+  const marqueeItems = [...items, ...items, ...items, ...items];
   return (
-    <div className="relative flex items-center justify-center w-full overflow-hidden py-4">
-      <div className="flex items-center justify-center gap-4 max-w-full px-4 overflow-x-auto no-scrollbar">
-        {items.map((item, idx) => (
-          <div key={idx} className="flex-shrink-0 w-64 md:w-80 h-48 md:h-56 card rounded-2xl overflow-hidden p-3 bg-card/80 backdrop-blur-md flex items-center justify-center border border-foreground/10 shadow-lg">
-            <img src={item.imageSrc} alt="Catering Produkt" className="w-full h-full object-contain rounded-xl" />
+    <div className="relative w-full overflow-hidden py-8">
+      <motion.div
+        className="flex items-center gap-6 w-max"
+        animate={{ x: ["0%", "-50%"] }}
+        transition={{ ease: "linear", duration: 30, repeat: Infinity }}
+      >
+        {marqueeItems.map((item, idx) => (
+          <div
+            key={idx}
+            className="flex-shrink-0 w-80 md:w-[520px] h-64 md:h-[420px] card rounded-3xl overflow-hidden p-4 bg-card/80 backdrop-blur-md flex items-center justify-center border border-foreground/10 shadow-xl"
+          >
+            <img
+              src={item.imageSrc}
+              alt="Catering Produkt"
+              className="w-full h-full object-contain rounded-2xl scale-110"
+            />
           </div>
         ))}
-      </div>
+      </motion.div>
     </div>
   );
 };
