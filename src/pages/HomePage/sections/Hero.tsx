@@ -62,41 +62,19 @@ const HeroInline = () => {
   return (
     <section
       aria-label="Hero section"
-      className="relative flex flex-col items-center justify-center gap-8 md:gap-10 w-full min-h-svh pt-25 pb-20 md:pt-30"
+      className="relative flex items-center justify-center w-full min-h-svh pt-25 pb-20 md:pt-30 overflow-hidden"
     >
       <HeroBackgroundSlot />
-      <div className="flex flex-col items-center gap-3 w-content-width mx-auto text-center">
-        <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
-          <p>{"Exzellentes Catering für Ihr Event"}</p>
+      <div className="w-content-width mx-auto flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
+        {/* Leerer Textbereich (40%) */}
+        <div className="w-full lg:w-[40%] flex flex-col justify-center min-h-[100px] lg:min-h-[400px]">
         </div>
 
-        <TextAnimation
-          text={"Qualität, die man schmeckt."}
-          variant={"slide-up"}
-          gradientText={true}
-          tag="h1"
-          className="md:max-w-8/10 text-7xl 2xl:text-8xl leading-[1.15] font-semibold text-center text-balance"
-        />
-
-        <TextAnimation
-          text={"Frisch. Hochwertig. Zuverlässig."}
-          variant={"slide-up"}
-          gradientText={false}
-          tag="p"
-          className="md:max-w-7/10 text-xl md:text-2xl font-medium leading-snug text-balance"
-        />
-
-        <p className="md:max-w-7/10 text-base md:text-lg text-foreground/80 leading-relaxed text-balance">
-          Mit ausgewählten Zutaten, liebevoller Zubereitung und pünktlicher Lieferung sorgen wir für einen professionellen Auftritt bei jedem Meeting.
-        </p>
-
-        <div className="flex flex-wrap justify-center gap-3 mt-2 md:mt-3">
-          <Button text={primaryButton.text} href={primaryButton.href} variant="primary"/>
-          <Button text={secondaryButton.text} href={secondaryButton.href} variant="secondary"animationDelay={0.1} />
+        {/* Bestehender Slider (60%) */}
+        <div className="w-full lg:w-[60%] overflow-hidden">
+          <Carousel />
         </div>
       </div>
-
-      <Carousel />
     </section>
   );
 };
