@@ -8,10 +8,10 @@ import { cls } from "@/lib/utils";
 
 const items = [
   {
-    title: "Fingerfood",
-    description: "Kleine Köstlichkeiten, groß im Geschmack.",
+    title: "Frühstück",
+    description: "Business Breakfast Essential – 14,90 € pro Person.",
     href: "#",
-    imageSrc: "http://img.b2bpic.net/free-photo/bruschetta_74190-5578.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786532910010-srnud2ob.jpg"
   },
   {
     title: "Hauptgänge",
