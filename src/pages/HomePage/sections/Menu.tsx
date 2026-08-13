@@ -11,9 +11,9 @@ import { cls } from "@/lib/utils";
 const items = [
   {
     title: "Frühstück",
-    description: "Business Breakfast Essential – 14,90 € pro Person.",
+    description: "Business Breakfast Essential – 16,90 € pro Person.",
     href: "#",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786532910010-srnud2ob.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786611504697-fre6r6yf.jpg"
   }
 ];
 
