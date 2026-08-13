@@ -15,16 +15,24 @@ export default function FaqSection(): React.JSX.Element {
           description="Alles, was Sie über unsere Abläufe wissen müssen."
           items={[
             {
-              question: "Wie lange im Voraus sollte ich buchen?",
-              answer: "„Für Business Breakfast & Lunch empfehlen wir eine Vorbestellung von 2–3 Werktagen. Bei größeren Bestellungen und Firmenevents empfehlen wir eine frühzeitige Anfrage. Kurzfristige Bestellungen sind je nach Verfügbarkeit ebenfalls möglich.“",
+              question: "Ab wie vielen Personen kann ich bestellen?",
+              answer: "Unsere Catering-Angebote sind ideal ab 10 Personen ausgelegt. Für andere Gruppengrößen sprechen Sie uns gerne direkt an.",
             },
             {
-              question: "Gibt es vegane Optionen?",
-              answer: "Ja, wir bieten eine Vielzahl an rein pflanzlichen Menüoptionen an.",
+              question: "Wie weit im Voraus sollte ich bestellen?",
+              answer: "Für Business Breakfast & Lunch empfehlen wir eine Vorbestellung von 2–3 Werktagen. Bei größeren Bestellungen und Firmenevents empfehlen wir eine frühzeitige Anfrage. Kurzfristige Bestellungen sind je nach Verfügbarkeit ebenfalls möglich.",
             },
             {
-              question: "Können Sie auch Geschirr stellen?",
-              answer: "Wir bieten einen Full-Service inklusive Geschirr, Besteck und Personal an.",
+              question: "Wohin liefert betr catering?",
+              answer: "Wir liefern zuverlässig in Nastätten und der gesamten Region direkt in Ihr Unternehmen oder an Ihre Event-Location.",
+            },
+            {
+              question: "Gibt es vegetarische und vegane Optionen?",
+              answer: "Ja, selbstverständlich! Wir bieten eine vielfältige Auswahl an vegetarischen und rein pflanzlichen Optionen an.",
+            },
+            {
+              question: "Kann ich individuelle Wünsche anfragen?",
+              answer: "Sehr gerne! Ob Unverträglichkeiten, spezielle Zusammenstellungen oder individuelle Catering-Konzepte – sprechen Sie uns einfach an.",
             },
           ]}
           textAnimation="slide-up"
