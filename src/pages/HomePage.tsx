@@ -14,10 +14,12 @@ import FaqSection from './HomePage/sections/Faq';
 import PartnersSection from './HomePage/sections/Partners';
 import ContactSection from './HomePage/sections/Contact';
 
-export default function HomePage(): React.JSX.Element {
+
+import BenefitsSection from './HomePage/sections/Benefits';export default function HomePage(): React.JSX.Element {
   return (
 <>
   <HeroSection />
+      <BenefitsSection />
 
   <ServicesSection />
 
