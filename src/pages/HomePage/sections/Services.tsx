@@ -8,40 +8,43 @@ import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 export default function ServicesSection(): React.JSX.Element {
   return (
     <div id="services" data-section="services">
-      <SectionErrorBoundary name="services">
-        <FeaturesDetailedCards
+        <SectionErrorBoundary name="services">
+              <FeaturesDetailedCards
           tag="Warum betr?"
           title="Qualität, die man schmeckt"
           description="Modern präsentiert, unkompliziert bestellt und zuverlässig geliefert."
           items={[
             {
               title: "Hochwertig präsentiert",
-              description: "Weil gutes Catering auch Eindruck machen darf. Moderne Breakfast - und Lunch-Konzepte, die auch bei Kundenterminen und Meetings professionell aussehen.",
-              tags: ["Catering", "Design"],
-              imageSrc: "https://picsum.photos/seed/282265329/1200/800"
+              description: "Weil gutes Catering auch Eindruck machen darf. Moderne Breakfast - und Lunch-Konzepte, die auch bei Kundenterminen und Meetings professionell aussehen. ",
+              tags: [
+                "",
+                "",
+              ],
+              imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-rice-grains-polenta-puffed-rice-cake-vegetables-wooden-table_23-2148062366.jpg",
             },
             {
               title: "Frisch Zubereitet",
-              description: "Qualität, die man schmeckt. Frische Zutaten, sorgfältige Zubereitung und ausgewählte Produkte für Breakfast und Lunch.",
-              tags: ["Service", "Frische Zutaten"],
-              imageSrc: "https://picsum.photos/seed/430703175/1200/800"
+              description: "Qualität, die man schmeckt. Frische Zutaten, sorgfältige Zubereitung und ausgewählte Produkte für Breakfast und Lunch. ",
+              tags: [
+                "Service",
+                "Frische Zutaten",
+              ],
+              imageSrc: "http://img.b2bpic.net/free-photo/closeup-businessman-serving-food-office-party_637285-12733.jpg",
             },
             {
               title: "Einfach geplant",
-              description: "Weniger Auswahlstress. Mehr Klarheit. Klare Pakete und feste Preise machen die Bestellung für Sie unkompliziert.",
-              tags: ["Klarheit", "Feste Preise"],
-              imageSrc: "https://picsum.photos/seed/1585298146/1200/800"
+              description: "Weniger Auswahlstress. Mehr Klarheit. Klare Pakete und feste Preise machen die Bestellung für Sie unkompliziert. ",
+              tags: [
+                "Klarheit",
+                "Feste Preise ",
+              ],
+              imageSrc: "http://img.b2bpic.net/free-photo/woman-working-as-professional-chef_23-2151864194.jpg",
             },
-            {
-              title: "Zuverlässig geliefert",
-              description: "Pünktlich, frisch und servierfertig direkt zu Ihrem Meeting oder Event geliefert. Entspannt genießen ohne Logistikstress.",
-              tags: ["Pünktlich", "Servierfertig"],
-              imageSrc: "https://picsum.photos/seed/487857620/1200/800"
-            }
           ]}
           textAnimation="fade-blur"
         />
-      </SectionErrorBoundary>
-    </div>
+        </SectionErrorBoundary>
+      </div>
   );
 }
