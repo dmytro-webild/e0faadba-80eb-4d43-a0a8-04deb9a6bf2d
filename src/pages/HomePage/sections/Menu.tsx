@@ -14,42 +14,6 @@ const items = [
     description: "Business Breakfast Essential – 14,90 € pro Person.",
     href: "#",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786532910010-srnud2ob.jpg"
-  },
-  {
-    title: "Hauptgänge",
-    description: "Von traditionell bis modern.",
-    href: "#",
-    imageSrc: ""
-  },
-  {
-    title: "Desserts",
-    description: "Süße Vollendung.",
-    href: "#",
-    imageSrc: ""
-  },
-  {
-    title: "Getränke",
-    description: "Erfrischend kuratiert.",
-    href: "#",
-    imageSrc: ""
-  },
-  {
-    title: "Salate",
-    description: "Frisch und gesund.",
-    href: "#",
-    imageSrc: ""
-  },
-  {
-    title: "Brotkörbe",
-    description: "Handwerklich gebacken.",
-    href: "#",
-    imageSrc: ""
-  },
-  {
-    title: "Buffets",
-    description: "Alles was Ihr Herz begehrt.",
-    href: "#",
-    imageSrc: ""
   }
 ];
 
@@ -71,23 +35,11 @@ interface FeaturesRevealCardsBentoProps {
 
 const MenuInline = () => {
   const gridClasses = [
-    "md:col-span-2",
-    "md:col-span-4",
-    "md:col-span-3",
-    "md:col-span-3",
-    "md:col-span-2",
-    "md:col-span-2",
-    "md:col-span-2",
+    "w-full",
   ];
 
   const staggerDelays = [
     0,
-    0.1,
-    0,
-    0.1,
-    0,
-    0.1,
-    0.2,
   ];
 
   return (
@@ -122,9 +74,9 @@ const MenuInline = () => {
           )}
         </div>
 
-        <div className="w-content-width mx-auto grid grid-cols-1 md:grid-cols-6 gap-3">
+        <div className="w-content-width mx-auto max-w-2xl flex justify-center">
           {items.map((item, index) => (
-            <ScrollReveal key={item.title} variant="fade-blur" delay={staggerDelays[index]} className={cls("col-span-1 group", gridClasses[index])}>
+            <ScrollReveal key={item.title} variant="fade-blur" delay={staggerDelays[index]} className="w-full group">
               <div className="block relative overflow-hidden rounded">
                 <div className="h-80 xl:h-100 2xl:h-120 overflow-hidden">
                   <ImageOrVideo
