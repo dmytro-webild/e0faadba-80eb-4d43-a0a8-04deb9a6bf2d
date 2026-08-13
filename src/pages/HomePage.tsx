@@ -9,12 +9,14 @@ import PartnersSection from './HomePage/sections/Partners';
 import ContactSection from './HomePage/sections/Contact';
 
 
-import LunchSection from './HomePage/sections/Lunch';export default function HomePage(): React.JSX.Element {
+import LunchSection from './HomePage/sections/Lunch';
+import SelectionSection from './HomePage/sections/Selection';export default function HomePage(): React.JSX.Element {
   return (
     <>
       <HeroSection />
       <MenuSection />
       <LunchSection />
+      <SelectionSection />
       <ServicesSection />
       <MetricsSection />
       <TestimonialsSection />
