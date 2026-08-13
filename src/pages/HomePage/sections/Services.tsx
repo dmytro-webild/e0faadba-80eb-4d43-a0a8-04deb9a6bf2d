@@ -10,9 +10,9 @@ export default function ServicesSection(): React.JSX.Element {
     <div id="services" data-section="services">
         <SectionErrorBoundary name="services">
               <FeaturesDetailedCards
-          tag="Warum wir?"
+          tag="Warum betr?"
           title="Qualität, die man schmeckt"
-          description="Wir legen höchsten Wert auf frische Zutaten, kreative Konzepte und einen erstklassigen Service."
+          description="Modern präsentiert, unkompliziert bestellt und zuverlässig geliefert."
           items={[
             {
               title: "Frische Zutaten",
