@@ -65,7 +65,7 @@ const MenuInline = () => {
           </div>
 
           <TextAnimation
-            text={"Business Breakfast & Lunch"}
+            text={"Business Breakfast"}
             variant={"fade"}
             gradientText={true}
             tag="h2"
@@ -73,7 +73,7 @@ const MenuInline = () => {
           />
 
           <TextAnimation
-            text={"Modernes Catering für Meetings, Workshops, Kundentermine und Teams. Wählen Sie zwischen unseren Frühstücks- und Lunch-Angeboten."}
+            text={"Frisch zubereitete Frühstücksplatten, Bagels und Snacks für den perfekten Start in den Tag."}
             variant={"fade"}
             gradientText={false}
             tag="p"
