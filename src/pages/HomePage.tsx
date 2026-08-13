@@ -1,7 +1,7 @@
 import React from 'react';
 import HeroSection from './HomePage/sections/Hero';
 import MenuSection from './HomePage/sections/Menu';
-import ServicesSection from './HomePage/sections/Services';
+import QualitätsSection from './HomePage/sections/Qualitäts';
 import MetricsSection from './HomePage/sections/Metrics';
 import TestimonialsSection from './HomePage/sections/Testimonials';
 import FaqSection from './HomePage/sections/Faq';
@@ -17,7 +17,7 @@ import SelectionSection from './HomePage/sections/Selection';export default func
       <MenuSection />
       <LunchSection />
       <SelectionSection />
-      <ServicesSection />
+      <QualitätsSection />
       <MetricsSection />
       <TestimonialsSection />
       <FaqSection />

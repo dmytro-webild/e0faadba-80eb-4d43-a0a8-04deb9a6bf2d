@@ -15,29 +15,29 @@ export default function ServicesSection(): React.JSX.Element {
           description="Modern präsentiert, unkompliziert bestellt und zuverlässig geliefert."
           items={[
             {
-              title: "Frische Zutaten",
-              description: "Nur das Beste kommt auf den Tisch. Regionale und saisonale Lebensmittel für maximale Frische.",
+              title: "Hochwertig präsentiert",
+              description: "Weil gutes Catering auch Eindruck machen darf. Moderne Breakfast - und Lunch-Konzepte, die auch bei Kundenterminen und Meetings professionell aussehen. ",
               tags: [
-                "BIO",
-                "Regional",
+                "",
+                "",
               ],
               imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-rice-grains-polenta-puffed-rice-cake-vegetables-wooden-table_23-2148062366.jpg",
             },
             {
-              title: "Exzellenter Service",
-              description: "Unser aufmerksames Team kümmert sich um alles, damit Sie sich voll auf Ihre Gäste konzentrieren können.",
+              title: "Frisch Zubereitet",
+              description: "Qualität, die man schmeckt. Frische Zutaten, sorgfältige Zubereitung und ausgewählte Produkte für Breakfast und Lunch. ",
               tags: [
                 "Service",
-                "Professional",
+                "Frische Zutaten",
               ],
               imageSrc: "http://img.b2bpic.net/free-photo/closeup-businessman-serving-food-office-party_637285-12733.jpg",
             },
             {
-              title: "Individuelle Planung",
-              description: "Jedes Event ist einzigartig. Wir planen gemeinsam mit Ihnen Ihr ganz persönliches Menü.",
+              title: "Einfach geplant",
+              description: "Weniger Auswahlstress. Mehr Klarheit. Klare Pakete und feste Preise machen die Bestellung für Sie unkompliziert. ",
               tags: [
-                "Individuell",
-                "Beratung",
+                "Klarheit",
+                "Feste Preise ",
               ],
               imageSrc: "http://img.b2bpic.net/free-photo/woman-working-as-professional-chef_23-2151864194.jpg",
             },
