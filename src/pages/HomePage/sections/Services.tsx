@@ -25,7 +25,7 @@ export default function ServicesSection(): React.JSX.Element {
             },
             {
               title: "",
-              description: "Unser aufmerksames Team kümmert sich um alles, damit Sie sich voll auf Ihre Gäste konzentrieren können.",
+              description: "Modernes Catering, das auch optisch Eindruck macht.",
               tags: [
                 "Service",
                 "Professional",
@@ -33,8 +33,8 @@ export default function ServicesSection(): React.JSX.Element {
               imageSrc: "http://img.b2bpic.net/free-photo/closeup-businessman-serving-food-office-party_637285-12733.jpg",
             },
             {
-              title: "Individuelle Planung",
-              description: "Jedes Event ist einzigartig. Wir planen gemeinsam mit Ihnen Ihr ganz persönliches Menü.",
+              title: "Für Business gemacht",
+              description: "Ideal für Meetings, Workshops und Kundentermine.",
               tags: [
                 "Individuell",
                 "Beratung",
