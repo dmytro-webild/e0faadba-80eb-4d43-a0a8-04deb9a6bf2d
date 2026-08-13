@@ -5,7 +5,7 @@ const benefits = [
   {
     icon: Sparkles,
     title: "FRISCH ZUBEREITET",
-    description: "Qualität, die man schmeckt.",
+    description: "Catering, das zum Buisness passt..",
   },
   {
     icon: Award,
