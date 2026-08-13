@@ -16,7 +16,7 @@ export default function FaqSection(): React.JSX.Element {
           items={[
             {
               question: "Wie lange im Voraus sollte ich buchen?",
-              answer: "Für kleine Events etwa 2-4 Wochen, für große Hochzeiten oder Firmenevents empfehlen wir 3-6 Monate.",
+              answer: "„Für Business Breakfast & Lunch empfehlen wir eine Vorbestellung von 2–3 Werktagen. Bei größeren Bestellungen und Firmenevents empfehlen wir eine frühzeitige Anfrage. Kurzfristige Bestellungen sind je nach Verfügbarkeit ebenfalls möglich.“",
             },
             {
               question: "Gibt es vegane Optionen?",
