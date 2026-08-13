@@ -10,10 +10,16 @@ import { cls } from "@/lib/utils";
 
 const items = [
   {
-    title: "Frühstück",
-    description: "Business Breakfast Essential – 16,90 € pro Person. Klicken zum Vergrößern.",
+    title: "Business Breakfast Essential",
+    description: "16,90 € pro Person. Klicken zum Vergrößern.",
     href: "#",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786611504697-fre6r6yf.jpg"
+  },
+  {
+    title: "Business Breakfast Signature",
+    description: "19,90 € pro Person. Klicken zum Vergrößern.",
+    href: "#",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786611884778-j55a9m4s.jpg"
   }
 ];
 
@@ -76,7 +82,7 @@ const MenuInline = () => {
           )}
         </div>
 
-        <div className="w-content-width mx-auto max-w-2xl flex justify-center">
+        <div className="w-content-width mx-auto max-w-2xl flex flex-col gap-8 justify-center">
           {items.map((item, index) => (
             <ScrollReveal key={item.title} variant="fade-blur" delay={staggerDelays[index]} className="w-full group">
               <div 
