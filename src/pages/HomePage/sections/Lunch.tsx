@@ -11,14 +11,9 @@ const lunchItems = [
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786613031909-5k6wae8v.jpg"
   },
   {
-    title: "Business Lunch Signature",
-    description: "22,90 € pro Person. Warmes Hauptgericht & frische Salatauswahl. Klicken zum Vergrößern.",
-    imageSrc: "https://picsum.photos/seed/702543658/1200/800"
-  },
-  {
-    title: "Business Lunch Deluxe",
-    description: "26,90 € pro Person. 3-Gänge Business Buffet inklusive Dessert. Klicken zum Vergrößern.",
-    imageSrc: "https://picsum.photos/seed/1634594426/1200/800"
+    title: "Business Lunch Signature Bowl",
+    description: "21,90 € pro Person. Klicken zum Vergrößern.",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786613259310-ch47fdzt.jpg"
   }
 ];
 
