@@ -13,7 +13,7 @@ export default function Layout() {
     },
     {
       "name": "Business Lunch",
-      "href": "#menu"
+      "href": "#lunch"
     },
     {
       "name": "Unsere Auswahl",
