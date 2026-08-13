@@ -34,6 +34,11 @@ const selectionItems = [
     title: "SWEET SELECTION",
     description: "Frisch. Leicht. Ausgewogen. Klicken zum Vergrößern.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786614597439-x87e7j1x.jpg"
+  },
+  {
+    title: "DRESSINGS",
+    description: "Frisch. Leicht. Ausgewogen. Klicken zum Vergrößern.",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786614714526-ujqf87z9.jpg"
   }
 ];
 
