@@ -11,12 +11,12 @@ export default function ServicesSection(): React.JSX.Element {
         <SectionErrorBoundary name="services">
               <FeaturesDetailedCards
           tag="Warum betr?"
-          title="Qualität, die man schmeckt"
-          description="Modern präsentiert, unkompliziert bestellt und zuverlässig geliefert."
+          title="Business Catering, das einfach funktioniert."
+          description="Klare Auswahl. Hochwertige Präsentation. Zuverlässig geliefert."
           items={[
             {
-              title: "Frische Zutaten",
-              description: "Nur das Beste kommt auf den Tisch. Regionale und saisonale Lebensmittel für maximale Frische.",
+              title: " Klare Pakete",
+              description: "Weniger Auswahlstress, schneller bestellt.",
               tags: [
                 "BIO",
                 "Regional",
@@ -24,7 +24,7 @@ export default function ServicesSection(): React.JSX.Element {
               imageSrc: "http://img.b2bpic.net/free-photo/overhead-view-rice-grains-polenta-puffed-rice-cake-vegetables-wooden-table_23-2148062366.jpg",
             },
             {
-              title: "Exzellenter Service",
+              title: "",
               description: "Unser aufmerksames Team kümmert sich um alles, damit Sie sich voll auf Ihre Gäste konzentrieren können.",
               tags: [
                 "Service",
