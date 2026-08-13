@@ -8,11 +8,15 @@ import { StyleProvider } from "@/components/ui/StyleProvider";
 export default function Layout() {
   const navItems = [
     {
-      "name": "Frühstück",
+      "name": "Business Breakfast",
       "href": "#menu"
     },
     {
-      "name": "Lunch",
+      "name": "Business Lunch",
+      "href": "#menu"
+    },
+    {
+      "name": "Unsere Auswahl",
       "href": "#menu"
     },
     {
