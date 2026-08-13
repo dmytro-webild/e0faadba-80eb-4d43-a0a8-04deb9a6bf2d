@@ -14,6 +14,11 @@ const lunchItems = [
     title: "Business Lunch Signature Bowl",
     description: "21,90 € pro Person. Klicken zum Vergrößern.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786613259310-ch47fdzt.jpg"
+  },
+  {
+    title: "Business Lunch Premium Bowl",
+    description: "27,90 € pro Person. Klicken zum Vergrößern.",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786613451621-ih3zmljx.jpg"
   }
 ];
 
