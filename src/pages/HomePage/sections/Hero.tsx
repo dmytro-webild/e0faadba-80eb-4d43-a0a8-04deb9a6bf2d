@@ -76,9 +76,9 @@ const HeroInline = () => {
             <span className="text-[#6e4a3b]">Better Meetings.</span>
           </h1>
           <p className="text-base md:text-lg text-foreground/80 font-normal leading-relaxed max-w-xl">
-            Modernes Frühstück und Lunch für Unternehmen, Meetings, Workshops und Teams.
+            Modernes Frühstück und Lunch für Unternehmen, Meetings, Workshops und Business Events.
             <br className="hidden sm:inline" />
-            Frisch zubereitet, hochwertig präsentiert und unkompliziert geliefert.
+            Frisch zubereitet, hochwertig präsentiert und zuverlässig geliefert.
           </p>
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-3">
             <a
