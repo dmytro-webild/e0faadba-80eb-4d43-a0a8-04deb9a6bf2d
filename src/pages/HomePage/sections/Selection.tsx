@@ -19,6 +19,11 @@ const selectionItems = [
     title: "THE NORDIC",
     description: "Frisch. Leicht. Ausgewogen. Klicken zum Vergrößern.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786613902529-bipi0es9.jpg"
+  },
+  {
+    title: "CHICKEN BOWL",
+    description: "Frisch. Leicht. Ausgewogen. Klicken zum Vergrößern.",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786614020952-asoctm45.jpg"
   }
 ];
 
