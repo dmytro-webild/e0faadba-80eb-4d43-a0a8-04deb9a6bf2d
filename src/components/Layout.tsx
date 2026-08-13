@@ -17,7 +17,7 @@ export default function Layout() {
     },
     {
       "name": "Unsere Auswahl",
-      "href": "#menu"
+      "href": "#selection"
     },
     {
       "name": "Warum betr?",
