@@ -24,8 +24,7 @@ export default function FaqSection(): React.JSX.Element {
             },
             {
               question: "Wohin liefert betr catering?",
-              answer: '„Wir liefern im gesamten Rhein-Lahn-Kreis sowie nach Koblenz, Wiesbaden, Limburg und Frankfurt – direkt ins Unternehmen, ins Büro oder an Ihre Event-Location. Weitere Liefergebiete sind auf Anfrage möglich."
-',
+              answer: "Wir liefern zuverlässig in Nastätten und der gesamten Region direkt in Ihr Unternehmen oder an Ihre Event-Location.",
             },
             {
               question: "Gibt es vegetarische und vegane Optionen?",
