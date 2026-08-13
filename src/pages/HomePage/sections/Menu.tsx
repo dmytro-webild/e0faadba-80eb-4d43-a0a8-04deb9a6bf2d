@@ -11,7 +11,7 @@ import { cls } from "@/lib/utils";
 const items = [
   {
     title: "Frühstück",
-    description: "Business Breakfast Essential – 16,90 € pro Person.",
+    description: "Business Breakfast Essential – 16,90 € pro Person. Klicken zum Vergrößern.",
     href: "#",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786611504697-fre6r6yf.jpg"
   }
@@ -34,6 +34,8 @@ interface FeaturesRevealCardsBentoProps {
 }
 
 const MenuInline = () => {
+  const [activeImage, setActiveImage] = useState("");
+
   const gridClasses = [
     "w-full",
   ];
@@ -77,7 +79,17 @@ const MenuInline = () => {
         <div className="w-content-width mx-auto max-w-2xl flex justify-center">
           {items.map((item, index) => (
             <ScrollReveal key={item.title} variant="fade-blur" delay={staggerDelays[index]} className="w-full group">
-              <div className="block relative overflow-hidden rounded">
+              <div 
+                className="block relative overflow-hidden rounded cursor-pointer"
+                onClick={() => setActiveImage(item.imageSrc)}
+                role="button"
+                tabIndex={0}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    setActiveImage(item.imageSrc);
+                  }
+                }}
+              >
                 <div className="h-80 xl:h-100 2xl:h-120 overflow-hidden">
                   <ImageOrVideo
                     imageSrc={item.imageSrc}
@@ -104,6 +116,32 @@ const MenuInline = () => {
           ))}
         </div>
       </div>
+
+      {activeImage ? (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 md:p-8 bg-black/80 backdrop-blur-md cursor-pointer"
+          onClick={() => setActiveImage("")}
+        >
+          <div
+            className="relative max-w-5xl max-h-[92vh] w-full flex items-center justify-center p-2"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={() => setActiveImage("")}
+              className="absolute -top-3 -right-3 z-50 p-2.5 rounded-full bg-black/80 text-white hover:bg-black transition-colors cursor-pointer shadow-lg border border-white/20"
+              aria-label="Schließen"
+            >
+              <X className="w-6 h-6" />
+            </button>
+            <img
+              src={activeImage}
+              alt="Vergrößerte Ansicht"
+              className="max-w-full max-h-[88vh] object-contain rounded-xl shadow-2xl border border-white/10"
+            />
+          </div>
+        </div>
+      ) : null}
     </section>
   );
 };
