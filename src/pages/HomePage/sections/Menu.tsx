@@ -26,12 +26,6 @@ const items = [
     description: "21,90 € pro Person. Klicken zum Vergrößern.",
     href: "#",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786612012427-cz8clufz.jpg"
-  },
-  {
-    title: "Business Breakfast Premium",
-    description: "24,90 € pro Person. Klicken zum Vergrößern.",
-    href: "#",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786612082851-r7uzntw7.jpg"
   }
 ];
 
