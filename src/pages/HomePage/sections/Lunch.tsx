@@ -7,8 +7,8 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 const lunchItems = [
   {
     title: "Business Lunch Essential",
-    description: "18,90 € pro Person. Frische Bowls, Wraps & Fingerfood. Klicken zum Vergrößern.",
-    imageSrc: "https://picsum.photos/seed/1833046953/1200/800"
+    description: "16,90 € pro Person. Klicken zum Vergrößern.",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786613031909-5k6wae8v.jpg"
   },
   {
     title: "Business Lunch Signature",
