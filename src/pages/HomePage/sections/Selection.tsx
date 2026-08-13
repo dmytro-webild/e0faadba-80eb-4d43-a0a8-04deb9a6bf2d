@@ -9,6 +9,11 @@ const selectionItems = [
     title: "THE AVO Bagel",
     description: "Frisch. Leicht. Ausgewogen. Klicken zum Vergrößern.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786613661514-iz7j0zkk.jpg"
+  },
+  {
+    title: "THE ROAST",
+    description: "Frisch. Leicht. Ausgewogen. Klicken zum Vergrößern.",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786613797472-ih10062f.jpg"
   }
 ];
 
