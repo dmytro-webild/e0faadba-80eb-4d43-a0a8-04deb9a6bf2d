@@ -24,6 +24,11 @@ const selectionItems = [
     title: "CHICKEN BOWL",
     description: "Frisch. Leicht. Ausgewogen. Klicken zum Vergrößern.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786614020952-asoctm45.jpg"
+  },
+  {
+    title: "LACHS BOWL",
+    description: "Frisch. Leicht. Ausgewogen. Klicken zum Vergrößern.",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786614143359-5j6mksv0.jpg"
   }
 ];
 
