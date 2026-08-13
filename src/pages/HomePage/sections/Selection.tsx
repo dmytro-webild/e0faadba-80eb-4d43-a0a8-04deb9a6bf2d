@@ -14,6 +14,11 @@ const selectionItems = [
     title: "THE ROAST",
     description: "Frisch. Leicht. Ausgewogen. Klicken zum Vergrößern.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786613797472-ih10062f.jpg"
+  },
+  {
+    title: "THE NORDIC",
+    description: "Frisch. Leicht. Ausgewogen. Klicken zum Vergrößern.",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786613902529-bipi0es9.jpg"
   }
 ];
 
