@@ -34,7 +34,7 @@ const TestimonialsInline = () => {
             {/* LINKS: Foto des Café Schöne Aussicht von außen */}
             <div className="w-full h-80 sm:h-96 lg:h-[460px] rounded-2xl overflow-hidden card border border-foreground/10 shadow-lg">
               <img
-                src="https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786623608959-t7k4i0lw.jpg"
+                src="https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786616082914-93x84mly.jpg"
                 alt="Café Schöne Aussicht Außenansicht"
                 className="w-full h-full object-cover rounded-2xl"
               />
@@ -46,7 +46,7 @@ const TestimonialsInline = () => {
               {/* Grafik oben */}
               <div className="w-full max-w-md rounded-xl overflow-hidden bg-background/50 p-3 border border-foreground/10">
                 <img
-                  src="https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786623608960-0igbdo3q.jpg"
+                  src="https://storage.googleapis.com/webild/users/user_3HRlQ1nnh4GZgBXN2EOLghUwYo7/uploaded-1786616082915-c27slv2u.jpg"
                   alt="betr catering × Café Schöne Aussicht"
                   className="w-full h-auto object-contain rounded-lg"
                 />
